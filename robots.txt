@@ -1,0 +1,16 @@
+# PDF Tools - robots.txt
+# Allows all crawlers to access all pages
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://pdftools.example.com/sitemap.xml
+
+# Crawl-delay for polite crawling (optional)
+# Crawl-delay: 10
+
+# Disallow admin or private areas (none in this static site)
+# Disallow: /assets/lib/
+# Disallow: /assets/js/tools/
+# Disallow: /design-system/

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>PDF Tools - Redirecting...</title>
+  <link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/">
+  <link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://pdftools.example.com/en/">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: #f8fafc;
+      color: #1e293b;
+    }
+    .container {
+      text-align: center;
+      padding: 2rem;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #2563eb;
+      margin-bottom: 1.5rem;
+    }
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: #2563eb;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+    }
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 3px solid #e2e8f0;
+      border-top-color: #2563eb;
+      border-radius: 50%;
+      margin: 0 auto 1.5rem;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    p { color: #64748b; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0f172a; color: #f1f5f9; }
+      p { color: #94a3b8; }
+      a { color: #3b82f6; }
+      .spinner { border-color: #1e293b; border-top-color: #3b82f6; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <span class="logo-icon">PT</span>
+      <span>PDF Tools</span>
+    </div>
+    <div class="spinner" aria-hidden="true"></div>
+    <p>Redirecting to your language...</p>
+    <p><a href="/en/" id="manual-link">Click here if not redirected</a></p>
+  </div>
+  <script>
+    (function() {
+      // Detect language
+      var lang = navigator.language || navigator.userLanguage || 'en';
+      var targetLang = lang.startsWith('es') ? 'es' : 'en';
+      var targetUrl = '/' + targetLang + '/';
+
+      // Update manual link
+      document.getElementById('manual-link').href = targetUrl;
+
+      // Redirect after short delay for UX
+      setTimeout(function() {
+        window.location.href = targetUrl;
+      }, 800);
+    })();
+  </script>
+</body>
+</html>

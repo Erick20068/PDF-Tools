@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- English Homepage -->
+  <url>
+    <loc>https://pdftools.example.com/en/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdftools.example.com/en/"/>
+  </url>
+
+  <!-- Spanish Homepage -->
+  <url>
+    <loc>https://pdftools.example.com/es/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdftools.example.com/en/"/>
+  </url>
+
+  <!-- English Tools -->
+  <url>
+    <loc>https://pdftools.example.com/en/merge-pdf/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/merge-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/unir-pdf/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/en/split-pdf/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/split-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/dividir-pdf/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/en/compress-image/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/compress-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/comprimir-imagen/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/en/convert-image/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/convert-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/convertir-imagen/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/en/image-to-pdf/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/image-to-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/imagen-a-pdf/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/en/resize-image/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/redimensionar-imagen/"/>
+  </url>
+
+  <!-- Spanish Tools -->
+  <url>
+    <loc>https://pdftools.example.com/es/unir-pdf/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/merge-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/unir-pdf/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/es/dividir-pdf/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/split-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/dividir-pdf/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/es/comprimir-imagen/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/compress-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/comprimir-imagen/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/es/convertir-imagen/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/convert-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/convertir-imagen/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/es/imagen-a-pdf/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/image-to-pdf/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/imagen-a-pdf/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/es/redimensionar-imagen/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/resize-image/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/redimensionar-imagen/"/>
+  </url>
+
+  <!-- Legal Pages English -->
+  <url>
+    <loc>https://pdftools.example.com/en/legal/privacy/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/legal/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/legal/privacidad/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/en/legal/terms/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/legal/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/legal/terminos/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/en/legal/cookies/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/legal/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/legal/cookies/"/>
+  </url>
+
+  <!-- Legal Pages Spanish -->
+  <url>
+    <loc>https://pdftools.example.com/es/legal/privacidad/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/legal/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/legal/privacidad/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/es/legal/terminos/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/legal/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/legal/terminos/"/>
+  </url>
+
+  <url>
+    <loc>https://pdftools.example.com/es/legal/cookies/</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdftools.example.com/en/legal/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pdftools.example.com/es/legal/cookies/"/>
+  </url>
+</urlset>
