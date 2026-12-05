@@ -1,9 +1,9 @@
 # PDF Tools - ads.txt
 # Authorized Digital Sellers for Google AdSense
-# Replace ca-pub-XXXXXXXXXXXXXXXX with your actual AdSense publisher ID
+# Replace ca-pub-5593055700927736 with your actual AdSense publisher ID
 # Format: domain, publisher_id, account_type, certification_authority_id
 
-google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-5593055700927736, DIRECT, f08c47fec0942fa0
 
 # Additional authorized sellers can be added below
 # Example:
